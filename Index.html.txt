@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jemputan Perkahwinan Abdul Hadi & Siti Zulaikha</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins;
+background:#f9f7f3;
+color:#333;
+text-align:center;
+}
+
+.cover{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("https://images.unsplash.com/photo-1520854221256-17451cc331bf") center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.cover h1{
+font-family:"Playfair Display";
+font-size:42px;
+margin:10px 0;
+}
+
+.section{
+padding:60px 20px;
+}
+
+.box{
+background:white;
+max-width:600px;
+margin:auto;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+h2{
+font-family:"Playfair Display";
+font-size:28px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#d4af37;
+color:white;
+text-decoration:none;
+border-radius:30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="cover">
+<h3>JEMPUTAN PERKAHWINAN</h3>
+<h1>ABDUL HADI</h1>
+<h1>&</h1>
+<h1>SITI ZULAIKHA</h1>
+<p>13 JUN 2026 | SABTU</p>
+</div>
+
+<div class="section">
+<div class="box">
+<h2>Dengan penuh kesyukuran</h2>
+<p>Kami menjemput Dato/Datin/Tuan/Puan/Encik/Cik
+ke majlis perkahwinan kami</p>
+
+<h2>ABDUL HADI BIN ABD RAZAK</h2>
+<p>dan</p>
+<h2>SITI ZULAIKHA</h2>
+</div>
+</div>
+
+<div class="section">
+<div class="box">
+<h2>Maklumat Majlis</h2>
+
+<p><b>Tarikh:</b> 13 JUN 2026</p>
+<p><b>Hari:</b> SABTU</p>
+<p><b>Masa Jamuan:</b> 11:00 PAGI – 4:00 PETANG</p>
+<p><b>Lokasi:</b> Shah's Beach Resort, Tanjung Kling, Melaka</p>
+
+<a class="btn" href="https://www.google.com/maps/search/Shah+Beach+Resort+Melaka" target="_blank">
+Buka Lokasi Majlis
+</a>
+
+</div>
+</div>
+
+<div class="section">
+<div class="box">
+<h2>Terima Kasih</h2>
+<p>Semoga dengan kehadiran dan doa restu
+daripada anda semua akan menyerikan lagi majlis kami.</p>
+
+<p><b>Abdul Hadi & Siti Zulaikha</b></p>
+</div>
+</div>
+
+</body>
+</html>
